@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36310.24 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Auth.Api", "Auth.Api\Auth.Api.csproj", "{B0CC78A9-00D0-41FF-B647-BA9AA24EEB92}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Auth.Data", "Auth.Domain\Auth.Data.csproj", "{3EF118BA-B780-42A3-8176-A1D4C1C0FF32}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B0CC78A9-00D0-41FF-B647-BA9AA24EEB92}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B0CC78A9-00D0-41FF-B647-BA9AA24EEB92}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B0CC78A9-00D0-41FF-B647-BA9AA24EEB92}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B0CC78A9-00D0-41FF-B647-BA9AA24EEB92}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3EF118BA-B780-42A3-8176-A1D4C1C0FF32}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3EF118BA-B780-42A3-8176-A1D4C1C0FF32}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3EF118BA-B780-42A3-8176-A1D4C1C0FF32}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3EF118BA-B780-42A3-8176-A1D4C1C0FF32}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {ECA1C86B-D99C-4095-8565-A322CCF6F857}
+	EndGlobalSection
+EndGlobal
